@@ -2,7 +2,7 @@
 
 A lightweight and flexible Unity editor extension to easily align, distribute, and arrange GameObjects in formations.
 
-![screenshot.png](Documentation%7E/Images/screenshot.png)
+![screenshot.png](Documentation~/Images/screenshot.png)
 
 ## Installation
 
