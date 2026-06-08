@@ -1,0 +1,11 @@
+{
+  "name": "com.armzni.object-aligner",
+  "version": "1.0.0",
+  "displayName": "Object Aligner and Formation Tool",
+  "description": "An editor tool to align selected GameObjects or arrange them into circle formations with adjustable spacing, padding, and sorting options.",
+  "unity": "2021.3",
+  "author": {
+    "name": "armzni",
+    "email": "arash1.ramzani@gmail.com"
+  }
+}
